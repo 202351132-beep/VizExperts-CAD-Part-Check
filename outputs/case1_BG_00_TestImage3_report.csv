@@ -1,0 +1,33 @@
+name,stencil,part_type,visible_px,status,confidence,shape_evidence,shape_vs_best_sibling,surround_contrast,sibling_outlier_z,best_offset_px,best_rotation_deg,bbox_xywh,reason
+side_cover,1,side_cover,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+box,2,box,2672128,PRESENT,1.0,0.411,,,,"(-1, 8)",0,"(1255, 193, 1819, 1927)",CAD outline found in the real image
+slanted_plate,3,slanted_plate,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+small_washer_2,4,small_washer,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+small_washer_1,5,small_washer,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+large_washer_5,6,large_washer,13900,PRESENT,0.65,0.345,0.634,0.593,0.72,"(2, 5)",25,"(1518, 1897, 233, 158)",CAD outline found in the real image
+large_washer_4,7,large_washer,25265,PRESENT,0.8,0.401,0.737,0.812,1.07,"(-9, 7)",10,"(1405, 919, 284, 257)",CAD outline found in the real image
+large_washer_3,8,large_washer,12519,PRESENT,0.85,0.43,0.79,0.155,1.29,"(7, 6)",5,"(2553, 1851, 229, 172)",CAD outline found in the real image
+large_washer_2,9,large_washer,17053,PRESENT,0.92,0.487,0.895,0.955,0.67,"(-4, 8)",5,"(2040, 1433, 251, 207)",CAD outline found in the real image
+large_washer_1,10,large_washer,23389,PRESENT,0.96,0.544,1.0,0.303,1.22,"(8, 3)",0,"(2658, 879, 277, 255)",CAD outline found in the real image
+M10_nuts_5,11,m10_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M10_nuts_4,12,m10_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M10_nuts_3,13,m10_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M10_nuts_2,14,m10_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M10_nuts_1,15,m10_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M8_nuts_3,16,m8_nuts,6476,PRESENT,0.98,0.303,,0.397,,"(5, -5)",0,"(2577, 634, 71, 111)",CAD outline found in the real image
+M8_nuts_6,17,m8_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M8_nuts_5,18,m8_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M8_nuts_4,19,m8_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M8_nuts_1,20,m8_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+M8_nuts_2,21,m8_nuts,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+hex nut style 1 gradeab_iso-7_BRep_1.019,22,hex nut style 1 gradeab_iso-7_brep_1,20255,PRESENT,0.95,0.455,0.942,0.224,0.81,"(9, 8)",25,"(2590, 1884, 172, 158)",CAD outline found in the real image
+hex nut style 1 gradeab_iso-7_BRep_1.020,23,hex nut style 1 gradeab_iso-7_brep_1,24809,PRESENT,0.96,0.483,1.0,0.916,0.81,"(-8, 10)",5,"(2080, 1471, 179, 182)",CAD outline found in the real image
+hex nut style 1 gradeab_iso-7_BRep_1.021,24,hex nut style 1 gradeab_iso-7_brep_1,30682,PRESENT,0.96,0.481,0.996,0.38,1.37,"(-3, -2)",30,"(2699, 931, 217, 193)",CAD outline found in the real image
+hex nut style 1 gradeab_iso-7_BRep_1.017,25,hex nut style 1 gradeab_iso-7_brep_1,31493,SUSPECT,0.83,0.306,0.634,0.732,3.47,"(10, 12)",-5,"(1450, 962, 191, 213)",shape is there but appearance differs from 4 identical parts (z=3.5)
+hex nut style 1 gradeab_iso-7_BRep_1.018,26,hex nut style 1 gradeab_iso-7_brep_1,20102,PRESENT,0.88,0.4,0.828,0.446,0.71,"(-9, 9)",30,"(1555, 1931, 157, 160)",CAD outline found in the real image
+hex nut style 1 gradeab_iso-7_BRep_1.003,27,hex nut style 1 gradeab_iso-7_brep_1,3107,PRESENT,1.0,0.668,,0.27,,"(-4, 1)",5,"(1244, 889, 36, 131)",CAD outline found in the real image
+hex nut style 1 gradeab_iso-7_BRep_1.004,28,hex nut style 1 gradeab_iso-7_brep_1,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+hex nut style 1 gradeab_iso-7_BRep_1.001,29,hex nut style 1 gradeab_iso-7_brep_1,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+hex nut style 1 gradeab_iso-7_BRep_1.002,30,hex nut style 1 gradeab_iso-7_brep_1,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+hex nut style 1 gradeab_iso-7_BRep_1.027,31,hex nut style 1 gradeab_iso-7_brep_1,0,NOT_IN_VIEW,0.0,,,,,,,,part is not visible in this CAD view (0 mask pixels)
+hex nut style 1 gradeab_iso-7_BRep_1.028,32,hex nut style 1 gradeab_iso-7_brep_1,5553,PRESENT,1.0,0.445,,0.852,,"(-4, 5)",0,"(2494, 660, 97, 63)",CAD outline found in the real image
